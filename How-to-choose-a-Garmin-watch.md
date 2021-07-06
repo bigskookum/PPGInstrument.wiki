@@ -13,7 +13,6 @@ First, PPG Instrument is compatible with the following devices:
 * quatix 3, 6
 * Venu, Venu 2, Venu Sq
 * vivoactive 3, 4
-* Rey, Darth Vader, Captain Marvel, First Avenger
 
 Here's the same watches, in ascending order of price, with some additional information about their different characteristics:
 
@@ -26,10 +25,6 @@ Here's the same watches, in ascending order of price, with some additional infor
 | vivoactive 4          | $350      |               | Yes        | 12.8 mm   | 45.1 x 45.1 mm | 22 mm      | 33.0 mm      | Round TFT    | 260 x 260  |
 | vivoactive 4S         | $350      |               | Yes        | 12.7 mm   | 40.0 x 40.0 mm | 18 mm      | 27.9 mm      | Round TFT    | 218 x 218  |
 | Approach S60          | $400      |               |            | 14.5 mm   | 46.0 x 46.0 mm | 22 mm      | 30.4 mm      | Round TFT    | 240 x 240  |
-| Captain Marvel        | $400      |               | Yes        | 12.7 mm   | 40.0 x 40.0 mm | 18 mm      | 27.9 mm      | Round TFT    | 218 x 218  |
-| Darth Vader           | $400      |               | Yes        | 12.8 mm   | 45.1 x 45.1 mm | 22 mm      | 33.0 mm      | Round TFT    | 260 x 260  |
-| First Avenger         | $400      |               | Yes        | 12.8 mm   | 45.1 x 45.1 mm | 22 mm      | 33.0 mm      | Round TFT    | 260 x 260  |
-| Rey                   | $400      |               | Yes        | 12.7 mm   | 40.0 x 40.0 mm | 18 mm      | 27.9 mm      | Round TFT    | 218 x 218  |
 | Venu 2                | $400      |               | Yes        | 12.2 mm   | 45.4 x 45.4 mm | 22 mm      | 33.0 mm      | Round AMOLED | 416 x 416  |
 | Venu 2S               | $400      |               | Yes        | 12.1 mm   | 40.4 x 40.4 mm | 18 mm      | 27.9 mm      | Round AMOLED | 360 x 360  |
 | Approach S62          | $500      |               |            | 14.8 mm   | 47.0 x 47.0 mm | 22 mm      | 33.0 mm      | Round TFT    | 260 x 260  |
